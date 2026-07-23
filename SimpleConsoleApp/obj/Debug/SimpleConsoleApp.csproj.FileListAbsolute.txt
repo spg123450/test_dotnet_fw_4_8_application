@@ -1,0 +1,6 @@
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\bin\Debug\SimpleConsoleApp.exe
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\bin\Debug\SimpleConsoleApp.pdb
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\obj\Debug\SimpleConsoleApp.csproj.AssemblyReference.cache
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\obj\Debug\SimpleConsoleApp.csproj.CoreCompileInputs.cache
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\obj\Debug\SimpleConsoleApp.exe
+D:\test_projects\test_dotnet_fw_4_8_application\SimpleConsoleApp\obj\Debug\SimpleConsoleApp.pdb
