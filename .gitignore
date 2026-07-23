@@ -1,0 +1,57 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+
+# Rider & ReSharper
+_ReSharper*/
+*.ReSharper*/
+
+# Files created by Visual Studio
+*.cache
+*.ilk
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Publish output
+publish/
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
